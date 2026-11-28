@@ -1,14 +1,30 @@
- Hey, I'm Adarsh Kumar Singh 
+👋 Hey, I'm Adarsh Kumar Singh
 
-### Software Engineering Student | Full-Stack Developer | AI Enthusiast
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Software+Engineering+Student;Full-Stack+Developer;AI+%26+GenAI+Enthusiast;Problem+Solver+%7C+Builder" />
+</p>
 
-I enjoy building practical software applications, solving challenging problems, and exploring how AI can improve developer workflows.
+<p align="center">
+  <a href="https://github.com/adarsh0018912">
+    <img src="https://komarev.com/ghpvc/?username=adarsh0018912&label=Profile+Views&color=0e75b6&style=flat" />
+  </a>
+</p>
 
-- 🎓 Software Engineering Student
-- 💻 Solved 600+ coding problems across programming platforms
-- 🚀 Building full-stack and AI-powered applications
-- 🤖 Exploring Generative AI, RAG and LLM integrations
-- 🌱 Currently working on **RepoIQ – AI-Based Documentation Generator**
+🚀 About Me
+
+Building applications, solving problems, and exploring the intersection of software engineering and AI.
+
+🎓 Software Engineering Student
+
+💻 Solved 600+ coding problems across programming platforms
+
+🚀 Building full-stack and AI-powered applications
+
+🤖 Exploring Generative AI, RAG & LLM integrations
+
+🌱 Currently building RepoIQ — AI-Powered Repository Intelligence
+
+🎯 Focused on backend engineering, system design & software development
 
 ---
 
