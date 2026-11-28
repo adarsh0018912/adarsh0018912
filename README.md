@@ -4,11 +4,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Software+Engineering+Student;Full-Stack+Developer;AI+%26+GenAI+Enthusiast;Problem+Solver+%7C+Builder" />
 </p>
 
-<p align="center">
-  <a href="https://github.com/adarsh0018912">
-    <img src="https://komarev.com/ghpvc/?username=adarsh0018912&label=Profile+Views&color=0e75b6&style=flat" />
-  </a>
-</p>
+
 
 🚀 About Me
 
