@@ -1,7 +1,7 @@
 👋 Hey, I'm Adarsh Kumar Singh
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Software+Engineering+Student;Full-Stack+Developer;AI+%26+GenAI+Enthusiast;Problem+Solver+%7C+Builder" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Software+Engineering+Student;Full-Stack+Developer;;Problem+Solver+%7C+Builder" />
 </p>
 
 
